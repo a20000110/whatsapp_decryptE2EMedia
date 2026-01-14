@@ -1,0 +1,24 @@
+{
+  "name": "whatsapp_decrypte2emedia",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/a20000110/whatsapp_decryptE2EMedia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/a20000110/whatsapp_decryptE2EMedia/issues"
+  },
+  "homepage": "https://github.com/a20000110/whatsapp_decryptE2EMedia#readme",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "futoin-hkdf": "^1.5.3"
+  }
+}
